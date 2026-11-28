@@ -30542,7 +30542,28 @@
       "transliteration": "To echete se mikro megethos;",
       "category": "Shopping",
       "generated_at": "2026-11-28T15:43:05.062899"
+    },
+    {
+      "english": "One, please, just one.",
+      "greek": "Ένα, σε παρακαλώ, μόνο ένα.",
+      "transliteration": "Ένα, se parakaló, móno éna.",
+      "category": "Numbers",
+      "generated_at": "2026-11-28T20:28:12.472886"
+    },
+    {
+      "english": "Two coffees, please.",
+      "greek": "Δύο καφέδες, σε παρακαλώ.",
+      "transliteration": "Dýo kafédhes, se parakaló.",
+      "category": "Numbers",
+      "generated_at": "2026-11-28T20:28:12.472901"
+    },
+    {
+      "english": "I’ll take three, thanks.",
+      "greek": "Θα πάρω τρία, ευχαριστώ.",
+      "transliteration": "Tha páro tría, efcharistó.",
+      "category": "Numbers",
+      "generated_at": "2026-11-28T20:28:12.472903"
     }
   ],
-  "last_updated": "2026-11-28T15:43:05.062903"
+  "last_updated": "2026-11-28T20:28:12.472904"
 }
