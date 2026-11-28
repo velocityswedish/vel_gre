@@ -30521,7 +30521,28 @@
       "transliteration": "I foní su me iremeí, stis dyskóles méres.",
       "category": "Love",
       "generated_at": "2026-11-27T19:24:58.377991"
+    },
+    {
+      "english": "Where is the supermarket?",
+      "greek": "Πού είναι το σούπερ μάρκετ;",
+      "transliteration": "Pou ine to sooper market;",
+      "category": "Shopping",
+      "generated_at": "2026-11-28T15:43:05.062884"
+    },
+    {
+      "english": "How much does this cost?",
+      "greek": "Πόσο κάνει αυτό;",
+      "transliteration": "Poso kani afto;",
+      "category": "Shopping",
+      "generated_at": "2026-11-28T15:43:05.062897"
+    },
+    {
+      "english": "Do you have this in small size?",
+      "greek": "Το έχετε σε μικρό μέγεθος;",
+      "transliteration": "To echete se mikro megethos;",
+      "category": "Shopping",
+      "generated_at": "2026-11-28T15:43:05.062899"
     }
   ],
-  "last_updated": "2026-11-27T19:24:58.377993"
+  "last_updated": "2026-11-28T15:43:05.062903"
 }
