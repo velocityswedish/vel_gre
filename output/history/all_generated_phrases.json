@@ -30584,7 +30584,28 @@
       "transliteration": "Píase mia mikrí níki, kai synehízies.",
       "category": "Growth",
       "generated_at": "2026-11-28T23:57:15.787397"
+    },
+    {
+      "english": "Hi, a table for two, please.",
+      "greek": "Γεια σας, ένα τραπέζι για δύο.",
+      "transliteration": "Yia sas, ena trapezi gia dyo.",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T15:44:11.600624"
+    },
+    {
+      "english": "Do you have a table for one?",
+      "greek": "Έχετε τραπέζι για ένα άτομο;",
+      "transliteration": "Ehete trapezi gia ena atomo?",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T15:44:11.600640"
+    },
+    {
+      "english": "Can we see the menu, please?",
+      "greek": "Μπορώ να δω τον κατάλογο, παρακαλώ;",
+      "transliteration": "Boró na do ton katalogo, parakalō?",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T15:44:11.600641"
     }
   ],
-  "last_updated": "2026-11-28T23:57:15.787399"
+  "last_updated": "2026-11-29T15:44:11.600643"
 }
