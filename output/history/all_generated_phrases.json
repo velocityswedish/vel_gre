@@ -30605,7 +30605,28 @@
       "transliteration": "Boró na do ton katalogo, parakalō?",
       "category": "Restaurant",
       "generated_at": "2026-11-29T15:44:11.600641"
+    },
+    {
+      "english": "I don’t feel well today, sorry.",
+      "greek": "Δεν νιώθω καλά σήμερα, συγγνώμη.",
+      "transliteration": "Den niótho kala símera, syggnómi.",
+      "category": "Health",
+      "generated_at": "2026-11-29T20:46:48.231214"
+    },
+    {
+      "english": "I think I’m getting a fever.",
+      "greek": "Νομίζω πως ανεβάζω πυρετό.",
+      "transliteration": "Nomízo pos anevázo pyretó.",
+      "category": "Health",
+      "generated_at": "2026-11-29T20:46:48.231231"
+    },
+    {
+      "english": "My throat hurts a lot.",
+      "greek": "Πονάει πολύ ο λαιμός μου.",
+      "transliteration": "Ponáei polí o laimós mou.",
+      "category": "Health",
+      "generated_at": "2026-11-29T20:46:48.231233"
     }
   ],
-  "last_updated": "2026-11-29T15:44:11.600643"
+  "last_updated": "2026-11-29T20:46:48.231234"
 }
