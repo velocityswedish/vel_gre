@@ -30626,7 +30626,28 @@
       "transliteration": "Ponáei polí o laimós mou.",
       "category": "Health",
       "generated_at": "2026-11-29T20:46:48.231233"
+    },
+    {
+      "english": "Hi, how are you?",
+      "greek": "Γεια σου, τι κάνεις;",
+      "transliteration": "Yia sou, ti kaneis?",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T00:43:28.539608"
+    },
+    {
+      "english": "Hey! Long time no see.",
+      "greek": "Γεια σου, καιρό έχουμε να τα πούμε.",
+      "transliteration": "Yia sou, yiro ehoume na ta poume.",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T00:43:28.539620"
+    },
+    {
+      "english": "Good morning! How’s it going?",
+      "greek": "Καλημέρα! Τι νέα;",
+      "transliteration": "Kalimera! Ti nea?",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T00:43:28.539622"
     }
   ],
-  "last_updated": "2026-11-29T20:46:48.231234"
+  "last_updated": "2026-11-30T00:43:28.539624"
 }
