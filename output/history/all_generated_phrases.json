@@ -30647,7 +30647,28 @@
       "transliteration": "Kalimera! Ti nea?",
       "category": "Greetings",
       "generated_at": "2026-11-30T00:43:28.539622"
+    },
+    {
+      "english": "I wake up early, and I stretch.",
+      "greek": "Ξυπνάω νωρίς, και τεντώνομαι λίγο.",
+      "transliteration": "Ksipnao noris, kai tenomamai ligo",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-30T19:32:59.288861"
+    },
+    {
+      "english": "First, I wash my face.",
+      "greek": "Πρώτα πλένω το πρόσωπό μου.",
+      "transliteration": "Prota pleno to prosopo mou",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-30T19:32:59.288873"
+    },
+    {
+      "english": "I brush my teeth, then I shower.",
+      "greek": "Βουρτσίζω τα δόντια μου, μετά κάνω ντους.",
+      "transliteration": "Voutsizo ta dontia mou, meta kano ntsous",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-30T19:32:59.288874"
     }
   ],
-  "last_updated": "2026-11-30T00:43:28.539624"
+  "last_updated": "2026-11-30T19:32:59.288875"
 }
