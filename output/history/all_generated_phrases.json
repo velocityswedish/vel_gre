@@ -30689,7 +30689,28 @@
       "transliteration": "Charáka pou se gnorisa, ime o Nikos.",
       "category": "Introductions",
       "generated_at": "2026-12-01T02:52:35.717953"
+    },
+    {
+      "english": "I can do this, one step.",
+      "greek": "Μπορώ να το κάνω, ένα βήμα.",
+      "transliteration": "Mporo na to kano, ena vima.",
+      "category": "Confidence",
+      "generated_at": "2026-12-01T08:44:19.850017"
+    },
+    {
+      "english": "I slow down, and I’m okay.",
+      "greek": "Το κόβω λίγο, είμαι καλά.",
+      "transliteration": "To kovo ligo, eimai kala.",
+      "category": "Confidence",
+      "generated_at": "2026-12-01T08:44:19.850032"
+    },
+    {
+      "english": "I breathe, then I just start.",
+      "greek": "Αναπνέω, μετά το ξεκινάω.",
+      "transliteration": "Anapnevω, meta to ksekinάo.",
+      "category": "Confidence",
+      "generated_at": "2026-12-01T08:44:19.850034"
     }
   ],
-  "last_updated": "2026-12-01T02:52:35.717955"
+  "last_updated": "2026-12-01T08:44:19.850037"
 }
