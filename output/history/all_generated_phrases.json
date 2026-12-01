@@ -30668,7 +30668,28 @@
       "transliteration": "Voutsizo ta dontia mou, meta kano ntsous",
       "category": "Daily Routine",
       "generated_at": "2026-11-30T19:32:59.288874"
+    },
+    {
+      "english": "Hi, how’s it going today?",
+      "greek": "Γεια σου, τι κάνεις σήμερα;",
+      "transliteration": "Geia sou, ti kaneis simera;",
+      "category": "Introductions",
+      "generated_at": "2026-12-01T02:52:35.717934"
+    },
+    {
+      "english": "Hey, long time no see!",
+      "greek": "Γεια, πολύ καιρό να σε δω!",
+      "transliteration": "Geia, poly kairo na se do!",
+      "category": "Introductions",
+      "generated_at": "2026-12-01T02:52:35.717950"
+    },
+    {
+      "english": "Nice to meet you, I’m Nikos.",
+      "greek": "Χάρηκα που σε γνώρισα, είμαι ο Νίκος.",
+      "transliteration": "Charáka pou se gnorisa, ime o Nikos.",
+      "category": "Introductions",
+      "generated_at": "2026-12-01T02:52:35.717953"
     }
   ],
-  "last_updated": "2026-11-30T19:32:59.288875"
+  "last_updated": "2026-12-01T02:52:35.717955"
 }
