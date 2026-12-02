@@ -30731,7 +30731,28 @@
       "transliteration": "Fovámai, allà to dialégo.",
       "category": "Courage",
       "generated_at": "2026-12-02T03:09:51.032694"
+    },
+    {
+      "english": "Come over, we’ll catch up.",
+      "greek": "Έλα, να τα πούμε από κοντά.",
+      "transliteration": "Ela, na ta poume apo konta.",
+      "category": "Friendship",
+      "generated_at": "2026-12-02T11:57:09.306096"
+    },
+    {
+      "english": "I’m glad you’re in my life.",
+      "greek": "Χαίρομαι που είσαι στη ζωή μου.",
+      "transliteration": "Chaíromai pou eísai sti zoi mou.",
+      "category": "Friendship",
+      "generated_at": "2026-12-02T11:57:09.306114"
+    },
+    {
+      "english": "Call me when you have time.",
+      "greek": "Πάρε με όταν έχεις χρόνο.",
+      "transliteration": "Pare me otan echeis chrono.",
+      "category": "Friendship",
+      "generated_at": "2026-12-02T11:57:09.306115"
     }
   ],
-  "last_updated": "2026-12-02T03:09:51.032698"
+  "last_updated": "2026-12-02T11:57:09.306117"
 }
