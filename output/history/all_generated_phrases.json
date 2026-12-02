@@ -30710,7 +30710,28 @@
       "transliteration": "Anapnevω, meta to ksekinάo.",
       "category": "Confidence",
       "generated_at": "2026-12-01T08:44:19.850034"
+    },
+    {
+      "english": "Breathe in, then do the thing.",
+      "greek": "Πάρε μια ανάσα, και κάνε το πράγμα.",
+      "transliteration": "Páre mia anasa, ke kane to pràgma.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T03:09:51.032680"
+    },
+    {
+      "english": "Even if it hurts, keep going.",
+      "greek": "Κι ας πονάει, συνέχισε.",
+      "transliteration": "Ki as ponáei, synechise.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T03:09:51.032692"
+    },
+    {
+      "english": "I’m scared, but I choose anyway.",
+      "greek": "Φοβάμαι, αλλά το διαλέγω.",
+      "transliteration": "Fovámai, allà to dialégo.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T03:09:51.032694"
     }
   ],
-  "last_updated": "2026-12-01T08:44:19.850037"
+  "last_updated": "2026-12-02T03:09:51.032698"
 }
