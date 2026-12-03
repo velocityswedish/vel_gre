@@ -30794,7 +30794,28 @@
       "transliteration": "Ei-nai dya-nat-os o ka-fes e-d-o?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-03T07:54:29.338852"
+    },
+    {
+      "english": "I’m so happy right now.",
+      "greek": "Είμαι πολύ χαρούμενος τώρα.",
+      "transliteration": "Ee-me poli charoumenos tora.",
+      "category": "Emotions",
+      "generated_at": "2026-12-03T15:15:24.618890"
+    },
+    {
+      "english": "I feel calm and relaxed.",
+      "greek": "Νιώθω ήρεμος και χαλαρός.",
+      "transliteration": "Nio-tho ire-mos ke xalaros.",
+      "category": "Emotions",
+      "generated_at": "2026-12-03T15:15:24.618903"
+    },
+    {
+      "english": "I’m nervous about tomorrow.",
+      "greek": "Αγχώνομαι για αύριο.",
+      "transliteration": "Akh-o-nome gia avrio.",
+      "category": "Emotions",
+      "generated_at": "2026-12-03T15:15:24.618905"
     }
   ],
-  "last_updated": "2026-12-03T07:54:29.338854"
+  "last_updated": "2026-12-03T15:15:24.618907"
 }
