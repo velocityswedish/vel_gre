@@ -30815,7 +30815,28 @@
       "transliteration": "Akh-o-nome gia avrio.",
       "category": "Emotions",
       "generated_at": "2026-12-03T15:15:24.618905"
+    },
+    {
+      "english": "I’m in a hurry, I can’t talk.",
+      "greek": "Βιάζομαι, δεν μπορώ να μιλήσω τώρα.",
+      "transliteration": "Viázome, den boró na milíso tóra.",
+      "category": "Work",
+      "generated_at": "2026-12-03T19:56:02.936534"
+    },
+    {
+      "english": "Can you check that for me?",
+      "greek": "Μπορείς να το ελέγξεις για μένα;",
+      "transliteration": "Borés na to elegkseis gia ména;",
+      "category": "Work",
+      "generated_at": "2026-12-03T19:56:02.936544"
+    },
+    {
+      "english": "Send it when you can.",
+      "greek": "Στείλ’ το όποτε μπορείς.",
+      "transliteration": "Steíl’ to ópote borís.",
+      "category": "Work",
+      "generated_at": "2026-12-03T19:56:02.936546"
     }
   ],
-  "last_updated": "2026-12-03T15:15:24.618907"
+  "last_updated": "2026-12-03T19:56:02.936548"
 }
