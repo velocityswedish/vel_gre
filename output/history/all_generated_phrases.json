@@ -30773,7 +30773,28 @@
       "transliteration": "As íne berδεménii méra, óchi esý.",
       "category": "Inspiration",
       "generated_at": "2026-12-02T15:18:42.055229"
+    },
+    {
+      "english": "Hi, do you have a table?",
+      "greek": "Γεια σου, έχετε τραπέζι;",
+      "transliteration": "Yasu, eh-e-te trape-zi?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-03T07:54:29.338838"
+    },
+    {
+      "english": "Can I get a cappuccino, please?",
+      "greek": "Μπορώ να πάρω ένα καπουτσίνο, σε παρακαλώ;",
+      "transliteration": "Boro na paro ena kapu-tsi-no, se para-ka-lo?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-03T07:54:29.338850"
+    },
+    {
+      "english": "Is this coffee strong?",
+      "greek": "Είναι δυνατός ο καφές εδώ;",
+      "transliteration": "Ei-nai dya-nat-os o ka-fes e-d-o?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-03T07:54:29.338852"
     }
   ],
-  "last_updated": "2026-12-02T15:18:42.055231"
+  "last_updated": "2026-12-03T07:54:29.338854"
 }
