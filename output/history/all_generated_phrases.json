@@ -30836,7 +30836,28 @@
       "transliteration": "Steíl’ to ópote borís.",
       "category": "Work",
       "generated_at": "2026-12-03T19:56:02.936546"
+    },
+    {
+      "english": "Can we have dinner together tonight?",
+      "greek": "Μπορούμε να φάμε μαζί απόψε;",
+      "transliteration": "Μπορούμε να φάμε μαζί απόψε;",
+      "category": "Family",
+      "generated_at": "2026-12-04T15:11:28.671437"
+    },
+    {
+      "english": "Did you call your sister already?",
+      "greek": "Πήρες τηλέφωνο την αδερφή σου;",
+      "transliteration": "Πήρες τηλέφωνο την αδερφή σου;",
+      "category": "Family",
+      "generated_at": "2026-12-04T15:11:28.671455"
+    },
+    {
+      "english": "I’ll see you at home later.",
+      "greek": "Θα σε δω στο σπίτι αργότερα.",
+      "transliteration": "Θα σε δω στο σπίτι αργότερα.",
+      "category": "Family",
+      "generated_at": "2026-12-04T15:11:28.671457"
     }
   ],
-  "last_updated": "2026-12-03T19:56:02.936548"
+  "last_updated": "2026-12-04T15:11:28.671459"
 }
