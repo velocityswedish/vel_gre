@@ -30920,7 +30920,28 @@
       "transliteration": "Sou synghoró, gia na proχωríso.",
       "category": "Forgiveness",
       "generated_at": "2026-12-05T15:48:56.313662"
+    },
+    {
+      "english": "Keep going, even when nobody notices.",
+      "greek": "Συνέχισε, ακόμα κι αν κανείς δεν το βλέπει.",
+      "transliteration": "Sinéchise, akóma ki an kanís den to vlépei",
+      "category": "Perseverance",
+      "generated_at": "2026-12-05T20:47:18.816167"
+    },
+    {
+      "english": "Take it slow, just don’t stop.",
+      "greek": "Πήγαινε αργά, αλλά μη σταματάς.",
+      "transliteration": "Píγene argá, allá mi stamátas",
+      "category": "Perseverance",
+      "generated_at": "2026-12-05T20:47:18.816184"
+    },
+    {
+      "english": "Breathe in, reset, then start again.",
+      "greek": "Πάρε ανάσα, ξαναβάστα, και ξεκίνα πάλι.",
+      "transliteration": "Páre anásа, ksana-vásta, ke xekína páli",
+      "category": "Perseverance",
+      "generated_at": "2026-12-05T20:47:18.816185"
     }
   ],
-  "last_updated": "2026-12-05T15:48:56.313663"
+  "last_updated": "2026-12-05T20:47:18.816187"
 }
