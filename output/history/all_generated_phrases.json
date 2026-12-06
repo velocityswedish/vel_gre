@@ -30983,7 +30983,28 @@
       "transliteration": "Pairno thiléfono énan ánthropo, kai elafráino.",
       "category": "Happiness",
       "generated_at": "2026-12-06T15:50:48.112602"
+    },
+    {
+      "english": "Close your eyes, just for a moment.",
+      "greek": "Κλείσε τα μάτια, μόνο για λίγο.",
+      "transliteration": "Klise ta mathia, mono gia ligo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T20:49:20.284587"
+    },
+    {
+      "english": "Inhale through the nose, exhale slowly.",
+      "greek": "Εισπνοή από τη μύτη, αργή εκπνοή.",
+      "transliteration": "Eisponi apo ti miti, argi ekpnoi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T20:49:20.284604"
+    },
+    {
+      "english": "Let your thoughts come and go.",
+      "greek": "Άσε τις σκέψεις να έρχονται και να φεύγουν.",
+      "transliteration": "Ase tis skepseis na erchontai kai na phevgoun",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T20:49:20.284605"
     }
   ],
-  "last_updated": "2026-12-06T15:50:48.112604"
+  "last_updated": "2026-12-06T20:49:20.284608"
 }
