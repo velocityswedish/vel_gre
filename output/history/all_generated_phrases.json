@@ -30941,7 +30941,28 @@
       "transliteration": "Páre anásа, ksana-vásta, ke xekína páli",
       "category": "Perseverance",
       "generated_at": "2026-12-05T20:47:18.816185"
+    },
+    {
+      "english": "Where is the classroom, please?",
+      "greek": "Πού είναι η τάξη, παρακαλώ;",
+      "transliteration": "Pou inei taxi, parakalo?",
+      "category": "School",
+      "generated_at": "2026-12-06T00:30:45.129049"
+    },
+    {
+      "english": "I need my notebook today.",
+      "greek": "Σήμερα θέλω το τετράδιό μου.",
+      "transliteration": "Simera thelo to tetradio mou.",
+      "category": "School",
+      "generated_at": "2026-12-06T00:30:45.129063"
+    },
+    {
+      "english": "Can I borrow a pen, please?",
+      "greek": "Μπορώ να πάρω ένα στυλό;",
+      "transliteration": "Boró na paro ena stilo?",
+      "category": "School",
+      "generated_at": "2026-12-06T00:30:45.129065"
     }
   ],
-  "last_updated": "2026-12-05T20:47:18.816187"
+  "last_updated": "2026-12-06T00:30:45.129067"
 }
