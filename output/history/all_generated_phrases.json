@@ -31025,7 +31025,28 @@
       "transliteration": "Mou echei piasei mia ligoura gia glikó.",
       "category": "Food",
       "generated_at": "2026-12-07T00:35:57.595152"
+    },
+    {
+      "english": "Before you answer, breathe once, then speak.",
+      "greek": "Πριν απαντήσεις, πάρε μια ανάσα, μετά μίλα.",
+      "transliteration": "Prin apantiseis, pare mia anasa, meta milа.",
+      "category": "Balance",
+      "generated_at": "2026-12-07T19:58:39.715696"
+    },
+    {
+      "english": "Unclench your face, slow down your day.",
+      "greek": "Χαλάρωσε το πρόσωπό σου, χαμήλωσε τον ρυθμό.",
+      "transliteration": "Chalarose to prosopo sou, chamiloose ton rythmo.",
+      "category": "Balance",
+      "generated_at": "2026-12-07T19:58:39.715712"
+    },
+    {
+      "english": "Step back for a second, choose calm.",
+      "greek": "Κάνε ένα βήμα πίσω, διάλεξε ηρεμία.",
+      "transliteration": "Kane ena vima piso, diale x e ire mia.",
+      "category": "Balance",
+      "generated_at": "2026-12-07T19:58:39.715713"
     }
   ],
-  "last_updated": "2026-12-07T00:35:57.595154"
+  "last_updated": "2026-12-07T19:58:39.715715"
 }
