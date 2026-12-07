@@ -31004,7 +31004,28 @@
       "transliteration": "Ase tis skepseis na erchontai kai na phevgoun",
       "category": "Mindfulness",
       "generated_at": "2026-12-06T20:49:20.284605"
+    },
+    {
+      "english": "I’d like a sandwich, please.",
+      "greek": "Θα ήθελα ένα σάντουιτς, παρακαλώ.",
+      "transliteration": "Tha ithela ena sandouits, parakaló.",
+      "category": "Food",
+      "generated_at": "2026-12-07T00:35:57.595138"
+    },
+    {
+      "english": "Is this vegetarian, by any chance?",
+      "greek": "Είναι αυτό χορτοφαγικό, κάπου;",
+      "transliteration": "Einai aftó hortofagikó, kapou?",
+      "category": "Food",
+      "generated_at": "2026-12-07T00:35:57.595150"
+    },
+    {
+      "english": "I’m craving something sweet right now.",
+      "greek": "Μου έχει πιάσει μια λιγούρα για γλυκό.",
+      "transliteration": "Mou echei piasei mia ligoura gia glikó.",
+      "category": "Food",
+      "generated_at": "2026-12-07T00:35:57.595152"
     }
   ],
-  "last_updated": "2026-12-06T20:49:20.284608"
+  "last_updated": "2026-12-07T00:35:57.595154"
 }
