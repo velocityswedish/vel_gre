@@ -31109,7 +31109,28 @@
       "transliteration": "Kán’ to tóra, óchi ótan niōseís étoimos.",
       "category": "Success",
       "generated_at": "2026-12-08T18:52:09.489693"
+    },
+    {
+      "english": "Start small, then keep going anyway.",
+      "greek": "Ξεκίνα μικρά, και συνέχισε έτσι κι αλλιώς.",
+      "transliteration": "Ksékina mikrá, kai synéchise étsi ki allios.",
+      "category": "Purpose",
+      "generated_at": "2026-12-08T23:42:38.611137"
+    },
+    {
+      "english": "Breathe, then speak your idea out loud.",
+      "greek": "Πάρε μια ανάσα, και πες την ιδέα σου.",
+      "transliteration": "Páre mia ánasa, kai pes tin idéa sou.",
+      "category": "Purpose",
+      "generated_at": "2026-12-08T23:42:38.611150"
+    },
+    {
+      "english": "If it’s messy, that’s still practice.",
+      "greek": "Αν είναι χαοτικό, είναι κι αυτό εξάσκηση.",
+      "transliteration": "An eínai chaotikó, eínai ki aftó exáskisi.",
+      "category": "Purpose",
+      "generated_at": "2026-12-08T23:42:38.611152"
     }
   ],
-  "last_updated": "2026-12-08T18:52:09.489695"
+  "last_updated": "2026-12-08T23:42:38.611154"
 }
