@@ -31130,7 +31130,28 @@
       "transliteration": "An eínai chaotikó, eínai ki aftó exáskisi.",
       "category": "Purpose",
       "generated_at": "2026-12-08T23:42:38.611152"
+    },
+    {
+      "english": "I’m on my way, wait a minute.",
+      "greek": "Έρχομαι, περίμενε λίγο.",
+      "transliteration": "Erchomai, périmene lígo.",
+      "category": "Time",
+      "generated_at": "2026-12-09T03:55:55.026467"
+    },
+    {
+      "english": "Sorry, I forgot your number.",
+      "greek": "Συγγνώμη, ξέχασα τον αριθμό σου.",
+      "transliteration": "Sygnōmi, xékhasa ton arithmó su.",
+      "category": "Time",
+      "generated_at": "2026-12-09T03:55:55.026479"
+    },
+    {
+      "english": "What time does it start?",
+      "greek": "Τι ώρα ξεκινάει;",
+      "transliteration": "Ti óra xekináei?",
+      "category": "Time",
+      "generated_at": "2026-12-09T03:55:55.026481"
     }
   ],
-  "last_updated": "2026-12-08T23:42:38.611154"
+  "last_updated": "2026-12-09T03:55:55.026483"
 }
