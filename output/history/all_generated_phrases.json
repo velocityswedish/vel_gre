@@ -31151,7 +31151,28 @@
       "transliteration": "Ti óra xekináei?",
       "category": "Time",
       "generated_at": "2026-12-09T03:55:55.026481"
+    },
+    {
+      "english": "You’re really sweet, χαίρομαι!",
+      "greek": "Είσαι πολύ γλυκός, χαίρομαι!",
+      "transliteration": "Isai poli glykos, chairemai",
+      "category": "Compliments",
+      "generated_at": "2026-12-09T21:27:44.839676"
+    },
+    {
+      "english": "That was genuinely impressive, μπράβο!",
+      "greek": "Αυτό ήταν πραγματικά εντυπωσιακό, μπράβο!",
+      "transliteration": "Afto itan pragmatika entiposiako, bravo",
+      "category": "Compliments",
+      "generated_at": "2026-12-09T21:27:44.839690"
+    },
+    {
+      "english": "You speak Greek so naturally.",
+      "greek": "Μιλάς ελληνικά τόσο φυσικά.",
+      "transliteration": "Mila s ellinika toso fizika",
+      "category": "Compliments",
+      "generated_at": "2026-12-09T21:27:44.839691"
     }
   ],
-  "last_updated": "2026-12-09T03:55:55.026483"
+  "last_updated": "2026-12-09T21:27:44.839692"
 }
