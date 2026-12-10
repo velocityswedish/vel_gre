@@ -31214,7 +31214,28 @@
       "transliteration": "Pies arga, na sou faínеtai pio elafrý.",
       "category": "Joy",
       "generated_at": "2026-12-10T07:54:08.568790"
+    },
+    {
+      "english": "I hop out of bed, slowly.",
+      "greek": "Σηκώνομαι από το κρεβάτι, σιγά-σιγά.",
+      "transliteration": "Sikonomai apo to krevati, siga-siga.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-10T23:11:42.593650"
+    },
+    {
+      "english": "I pull on my clothes, quickly.",
+      "greek": "Βάζω τα ρούχα μου, γρήγορα.",
+      "transliteration": "Vazo ta roucha mou, grigora.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-10T23:11:42.593662"
+    },
+    {
+      "english": "I make my bed, before anything else.",
+      "greek": "Στρώνω το κρεβάτι μου, πριν απ' όλα.",
+      "transliteration": "Strono to krevatì mou, prin ap' ola.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-10T23:11:42.593664"
     }
   ],
-  "last_updated": "2026-12-10T07:54:08.568792"
+  "last_updated": "2026-12-10T23:11:42.593666"
 }
