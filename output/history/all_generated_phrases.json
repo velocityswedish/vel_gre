@@ -31235,7 +31235,28 @@
       "transliteration": "Strono to krevatì mou, prin ap' ola.",
       "category": "Daily Routine",
       "generated_at": "2026-12-10T23:11:42.593664"
+    },
+    {
+      "english": "Sorry, I didn’t mean to bother you.",
+      "greek": "Συγγνώμη, δεν ήθελα να σε ενοχλήσω.",
+      "transliteration": "Siggnómi, den íthela na se enochlíso.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-11T06:03:39.831591"
+    },
+    {
+      "english": "Sorry for the mess, I’ll clean it up.",
+      "greek": "Συγγνώμη για την ακαταστασία, θα το μαζέψω.",
+      "transliteration": "Siggnómi ya tin akatatassía, tha to mazépsō.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-11T06:03:39.831606"
+    },
+    {
+      "english": "Sorry, I’m running late.",
+      "greek": "Συγγνώμη, αργώ λίγο.",
+      "transliteration": "Siggnómi, argó lígo.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-11T06:03:39.831608"
     }
   ],
-  "last_updated": "2026-12-10T23:11:42.593666"
+  "last_updated": "2026-12-11T06:03:39.831609"
 }
