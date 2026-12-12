@@ -31298,7 +31298,28 @@
       "transliteration": "Taktopoies e tis skepseis sou, mono gia simera.",
       "category": "Self Improvement",
       "generated_at": "2026-12-11T23:46:49.857206"
+    },
+    {
+      "english": "Go straight ahead, then turn right.",
+      "greek": "Πήγαινε ίσια, και μετά στρίψε δεξιά.",
+      "transliteration": "Pigene isa, ke meta stipse dexia.",
+      "category": "Directions",
+      "generated_at": "2026-12-12T06:01:25.816293"
+    },
+    {
+      "english": "Turn left at the next corner.",
+      "greek": "Στρίψε αριστερά στην επόμενη γωνία.",
+      "transliteration": "Stipse aristera stin epomeni gonia.",
+      "category": "Directions",
+      "generated_at": "2026-12-12T06:01:25.816305"
+    },
+    {
+      "english": "It's right over there, near the café.",
+      "greek": "Είναι ακριβώς εκεί, κοντά στο καφέ.",
+      "transliteration": "Einai akrivos ekei, konta sto kafe.",
+      "category": "Directions",
+      "generated_at": "2026-12-12T06:01:25.816307"
     }
   ],
-  "last_updated": "2026-12-11T23:46:49.857208"
+  "last_updated": "2026-12-12T06:01:25.816309"
 }
