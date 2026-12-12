@@ -31340,7 +31340,28 @@
       "transliteration": "Efcharisto ya ti vrochi, pou ta drosizei.",
       "category": "Gratitude",
       "generated_at": "2026-12-12T09:54:29.666392"
+    },
+    {
+      "english": "You can do it, even afraid.",
+      "greek": "Μπορείς, κι ας φοβάσαι λίγο.",
+      "transliteration": "Boreis, ki as fovaise ligo.",
+      "category": "Courage",
+      "generated_at": "2026-12-12T22:31:22.333313"
+    },
+    {
+      "english": "Take a breath, then answer boldly.",
+      "greek": "Πάρε μια ανάσα, και απάντησε θαρρετά.",
+      "transliteration": "Pare mia anasa, ke apanthise tharreta.",
+      "category": "Courage",
+      "generated_at": "2026-12-12T22:31:22.333325"
+    },
+    {
+      "english": "Go on, one small thing at a time.",
+      "greek": "Συνέχισε, ένα μικρό βήμα τη φορά.",
+      "transliteration": "Synexise, ena mikro vima ti fora.",
+      "category": "Courage",
+      "generated_at": "2026-12-12T22:31:22.333327"
     }
   ],
-  "last_updated": "2026-12-12T09:54:29.666394"
+  "last_updated": "2026-12-12T22:31:22.333329"
 }
