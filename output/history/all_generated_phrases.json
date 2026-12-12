@@ -31319,7 +31319,28 @@
       "transliteration": "Einai akrivos ekei, konta sto kafe.",
       "category": "Directions",
       "generated_at": "2026-12-12T06:01:25.816307"
+    },
+    {
+      "english": "Thank you, for coffee, this morning.",
+      "greek": "Σε ευχαριστώ, για τον καφέ, σήμερα το πρωί.",
+      "transliteration": "Se efcharisto, ya ton kafe, simera to proi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T09:54:29.666376"
+    },
+    {
+      "english": "I’m grateful for clean, quiet sleep.",
+      "greek": "Είμαι ευγνώμων για έναν ήσυχο ύπνο.",
+      "transliteration": "Eimai evghnomon ya enan isikho ypno.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T09:54:29.666390"
+    },
+    {
+      "english": "Thanks for the rain, keeping things fresh.",
+      "greek": "Ευχαριστώ για τη βροχή, που τα δροσίζει.",
+      "transliteration": "Efcharisto ya ti vrochi, pou ta drosizei.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T09:54:29.666392"
     }
   ],
-  "last_updated": "2026-12-12T06:01:25.816309"
+  "last_updated": "2026-12-12T09:54:29.666394"
 }
