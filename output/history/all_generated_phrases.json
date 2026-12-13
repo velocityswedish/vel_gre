@@ -31361,7 +31361,28 @@
       "transliteration": "Synexise, ena mikro vima ti fora.",
       "category": "Courage",
       "generated_at": "2026-12-12T22:31:22.333327"
+    },
+    {
+      "english": "What’s today’s pastry, please?",
+      "greek": "Τι γλυκό έχετε σήμερα, παρακαλώ;",
+      "transliteration": "Ti glyko echete simera, parakalo?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-13T04:48:08.574164"
+    },
+    {
+      "english": "Do you have oat milk?",
+      "greek": "Έχετε γάλα βρώμης;",
+      "transliteration": "Echete gala vrōmis?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-13T04:48:08.574177"
+    },
+    {
+      "english": "Could I see the menu?",
+      "greek": "Μπορώ να δω τον κατάλογο;",
+      "transliteration": "Boró na do ton katalogo?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-13T04:48:08.574178"
     }
   ],
-  "last_updated": "2026-12-12T22:31:22.333329"
+  "last_updated": "2026-12-13T04:48:08.574180"
 }
