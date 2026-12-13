@@ -31403,7 +31403,28 @@
       "transliteration": "Otan eimai kourasmenos, dialego pάλι tin elpida.",
       "category": "Hope",
       "generated_at": "2026-12-13T07:44:02.311005"
+    },
+    {
+      "english": "Good evening, we'd like to eat here.",
+      "greek": "Καλησπέρα, θέλουμε να φάμε εδώ.",
+      "transliteration": "Kalispera, thelume na fame edo.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T21:59:16.815095"
+    },
+    {
+      "english": "We’re hungry, what do you recommend?",
+      "greek": "Πεινάμε, τι μας προτείνετε;",
+      "transliteration": "Peiname, ti mas proteinete?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T21:59:16.815110"
+    },
+    {
+      "english": "Do you have vegetarian options?",
+      "greek": "Έχετε επιλογές για χορτοφάγους;",
+      "transliteration": "Ehete epiloges gia hortofagous?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T21:59:16.815112"
     }
   ],
-  "last_updated": "2026-12-13T07:44:02.311007"
+  "last_updated": "2026-12-13T21:59:16.815114"
 }
