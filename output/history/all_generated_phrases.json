@@ -31424,7 +31424,28 @@
       "transliteration": "Ehete epiloges gia hortofagous?",
       "category": "Restaurant",
       "generated_at": "2026-12-13T21:59:16.815112"
+    },
+    {
+      "english": "It’s really cold outside, brr!",
+      "greek": "Έξω κάνει πολύ κρύο, μπρρ!",
+      "transliteration": "Exo kani poly kryo, brrr!",
+      "category": "Weather",
+      "generated_at": "2026-12-14T03:56:16.992570"
+    },
+    {
+      "english": "It looks like it’s going to rain.",
+      "greek": "Φαίνεται πως θα βρέξει.",
+      "transliteration": "Feineta pos tha vrecei.",
+      "category": "Weather",
+      "generated_at": "2026-12-14T03:56:16.992583"
+    },
+    {
+      "english": "The sun is out, finally!",
+      "greek": "Ο ήλιος βγήκε, επιτέλους!",
+      "transliteration": "O ilios vike, epitelous!",
+      "category": "Weather",
+      "generated_at": "2026-12-14T03:56:16.992585"
     }
   ],
-  "last_updated": "2026-12-13T21:59:16.815114"
+  "last_updated": "2026-12-14T03:56:16.992587"
 }
