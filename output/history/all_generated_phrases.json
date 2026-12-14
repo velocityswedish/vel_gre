@@ -31445,7 +31445,28 @@
       "transliteration": "O ilios vike, epitelous!",
       "category": "Weather",
       "generated_at": "2026-12-14T03:56:16.992585"
+    },
+    {
+      "english": "I’m really excited for tonight,",
+      "greek": "Είμαι πολύ ενθουσιασμένος για απόψε,",
+      "transliteration": "Eimai poli enthusiasmenos gia apopse,",
+      "category": "Emotions",
+      "generated_at": "2026-12-14T08:14:06.508548"
+    },
+    {
+      "english": "I’m relieved it’s over, thank God,",
+      "greek": "Ανακουφίστηκα που τελείωσε, δόξα τω Θεώ,",
+      "transliteration": "Anakoufistika pou teleiose, doxa to Theo,",
+      "category": "Emotions",
+      "generated_at": "2026-12-14T08:14:06.508559"
+    },
+    {
+      "english": "I’m scared something will go wrong,",
+      "greek": "Φοβάμαι ότι θα γίνει κάποιο μπέρδεμα,",
+      "transliteration": "Fovamai oti tha ginei kapoio berrdevma,",
+      "category": "Emotions",
+      "generated_at": "2026-12-14T08:14:06.508561"
     }
   ],
-  "last_updated": "2026-12-14T03:56:16.992587"
+  "last_updated": "2026-12-14T08:14:06.508563"
 }
