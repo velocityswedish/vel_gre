@@ -31508,7 +31508,28 @@
       "transliteration": "Chairemo pou se xanavlepō!",
       "category": "Small Talk",
       "generated_at": "2026-12-15T10:15:23.781680"
+    },
+    {
+      "english": "I’m heading to the office now.",
+      "greek": "Πηγαίνω τώρα στο γραφείο.",
+      "transliteration": "Piγένω tora sto grafeío.",
+      "category": "Work",
+      "generated_at": "2026-12-15T14:22:44.181923"
+    },
+    {
+      "english": "I’ll take care of it today.",
+      "greek": "Το αναλαμβάνω σήμερα εγώ.",
+      "transliteration": "To analambáno símera egó.",
+      "category": "Work",
+      "generated_at": "2026-12-15T14:22:44.181941"
+    },
+    {
+      "english": "Can you send me the file?",
+      "greek": "Μπορείς να μου στείλεις το αρχείο;",
+      "transliteration": "Borís na mou steíleis to arχío?",
+      "category": "Work",
+      "generated_at": "2026-12-15T14:22:44.181942"
     }
   ],
-  "last_updated": "2026-12-15T10:15:23.781682"
+  "last_updated": "2026-12-15T14:22:44.181944"
 }
