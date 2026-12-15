@@ -31487,7 +31487,28 @@
       "transliteration": "Chalarose tous omous, kai mila.",
       "category": "Confidence",
       "generated_at": "2026-12-15T02:16:12.792240"
+    },
+    {
+      "english": "Hi, how’s your day going?",
+      "greek": "Γεια σου, πώς πάει η μέρα σου;",
+      "transliteration": "Geia sou, pos paeii mera sou?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-15T10:15:23.781664"
+    },
+    {
+      "english": "What are you up to today?",
+      "greek": "Τι κάνεις σήμερα;",
+      "transliteration": "Ti kaneis simera?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-15T10:15:23.781678"
+    },
+    {
+      "english": "Nice to see you again!",
+      "greek": "Χαίρομαι που σε ξαναβλέπω!",
+      "transliteration": "Chairemo pou se xanavlepō!",
+      "category": "Small Talk",
+      "generated_at": "2026-12-15T10:15:23.781680"
     }
   ],
-  "last_updated": "2026-12-15T02:16:12.792242"
+  "last_updated": "2026-12-15T10:15:23.781682"
 }
