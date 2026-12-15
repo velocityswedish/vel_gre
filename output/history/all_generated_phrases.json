@@ -31466,7 +31466,28 @@
       "transliteration": "Fovamai oti tha ginei kapoio berrdevma,",
       "category": "Emotions",
       "generated_at": "2026-12-14T08:14:06.508561"
+    },
+    {
+      "english": "I can handle this, one breath at a time.",
+      "greek": "Μπορώ να το διαχειριστώ, με μια ανάσα.",
+      "transliteration": "Boro na to diaheiristho, me mia anasa.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T02:16:12.792225"
+    },
+    {
+      "english": "I’ve got this, even if I’m nervous.",
+      "greek": "Το έχω, ακόμα κι αν αγχώνομαι.",
+      "transliteration": "To echo, akoma ki an agchonomai.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T02:16:12.792238"
+    },
+    {
+      "english": "Relax your shoulders, then speak.",
+      "greek": "Χαλάρωσε τους ώμους, και μίλα.",
+      "transliteration": "Chalarose tous omous, kai mila.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T02:16:12.792240"
     }
   ],
-  "last_updated": "2026-12-14T08:14:06.508563"
+  "last_updated": "2026-12-15T02:16:12.792242"
 }
