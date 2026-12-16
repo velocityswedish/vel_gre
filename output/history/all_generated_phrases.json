@@ -31550,7 +31550,28 @@
       "transliteration": "Chairo̱mai pou se vlepō páli.",
       "category": "Greetings",
       "generated_at": "2026-12-16T02:30:40.362611"
+    },
+    {
+      "english": "Come, let’s eat together now, Mom.",
+      "greek": "Έλα, πάμε να φάμε μαζί, μαμά.",
+      "transliteration": "Ela, pane na fame mazi, mama.",
+      "category": "Family",
+      "generated_at": "2026-12-16T06:04:23.056758"
+    },
+    {
+      "english": "Dad, I’m home, I made it.",
+      "greek": "Μπαμπά, γύρισα, τα κατάφερα.",
+      "transliteration": "Baba, gyrisa, ta katafera.",
+      "category": "Family",
+      "generated_at": "2026-12-16T06:04:23.056775"
+    },
+    {
+      "english": "How’s your sister doing lately?",
+      "greek": "Πώς πάει η αδερφή σου τελευταία;",
+      "transliteration": "Pos paii aderfi sou teleftaia?",
+      "category": "Family",
+      "generated_at": "2026-12-16T06:04:23.056777"
     }
   ],
-  "last_updated": "2026-12-16T02:30:40.362614"
+  "last_updated": "2026-12-16T06:04:23.056779"
 }
