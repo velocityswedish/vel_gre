@@ -31571,7 +31571,28 @@
       "transliteration": "Pos paii aderfi sou teleftaia?",
       "category": "Family",
       "generated_at": "2026-12-16T06:04:23.056777"
+    },
+    {
+      "english": "I’ll make it easier for you.",
+      "greek": "Θα στο κάνω πιο εύκολο.",
+      "transliteration": "Tha sto kánō pio efkolo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T08:48:54.605427"
+    },
+    {
+      "english": "You go first, I’m right behind.",
+      "greek": "Εσύ πρώτος",
+      "transliteration": "Esy prótos/prótí, egó píso su.",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T08:48:54.605440"
+    },
+    {
+      "english": "No worries, I’ve got you.",
+      "greek": "Χωρίς άγχος, σε έχω.",
+      "transliteration": "Chōris ánxos, se échō.",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T08:48:54.605441"
     }
   ],
-  "last_updated": "2026-12-16T06:04:23.056779"
+  "last_updated": "2026-12-16T08:48:54.605443"
 }
