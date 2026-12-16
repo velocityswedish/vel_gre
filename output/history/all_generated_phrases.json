@@ -31529,7 +31529,28 @@
       "transliteration": "Borís na mou steíleis to arχío?",
       "category": "Work",
       "generated_at": "2026-12-15T14:22:44.181942"
+    },
+    {
+      "english": "Hey, how’s everything going?",
+      "greek": "Γεια σου, τι γίνεται;",
+      "transliteration": "Gia sou, ti gínetai?",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T02:30:40.362594"
+    },
+    {
+      "english": "Hi, nice to meet you.",
+      "greek": "Γεια σου, χαίρομαι που σε γνώρισα.",
+      "transliteration": "Gia sou, chero̱mai pou se gnōrisa.",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T02:30:40.362609"
+    },
+    {
+      "english": "Good to see you again.",
+      "greek": "Χαίρομαι που σε βλέπω πάλι.",
+      "transliteration": "Chairo̱mai pou se vlepō páli.",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T02:30:40.362611"
     }
   ],
-  "last_updated": "2026-12-15T14:22:44.181944"
+  "last_updated": "2026-12-16T02:30:40.362614"
 }
