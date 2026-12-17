@@ -31676,7 +31676,28 @@
       "transliteration": "Ehei voloseii miti mou, den anapneo kala.",
       "category": "Health",
       "generated_at": "2026-12-17T13:32:01.551480"
+    },
+    {
+      "english": "Slow down, choose calm, keep going.",
+      "greek": "Μείωσε λίγο, διάλεξε ηρεμία, συνέχισε.",
+      "transliteration": "Meiose ligo, dialexe imerìa, synechise.",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T18:01:35.996233"
+    },
+    {
+      "english": "Write it down, then let it go.",
+      "greek": "Γράψ’ το, και μετά άφησέ το.",
+      "transliteration": "Gràps’ to, kai meta àfise to.",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T18:01:35.996245"
+    },
+    {
+      "english": "One breath, one step, right now.",
+      "greek": "Μια ανάσα, ένα βήμα, τώρα.",
+      "transliteration": "Mia anàsa, ena vima, tora.",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T18:01:35.996247"
     }
   ],
-  "last_updated": "2026-12-17T13:32:01.551483"
+  "last_updated": "2026-12-17T18:01:35.996249"
 }
