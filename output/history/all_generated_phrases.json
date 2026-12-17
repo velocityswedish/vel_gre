@@ -31655,7 +31655,28 @@
       "transliteration": "Allakse ti skinē, kai allazun oi idees.",
       "category": "Creativity",
       "generated_at": "2026-12-17T00:35:26.332385"
+    },
+    {
+      "english": "I feel run-down today, I’m exhausted.",
+      "greek": "Νιώθω πεσμένος σήμερα, έχω εξαντληθεί.",
+      "transliteration": "Niootho pesmenos simera, echo exanthlithei.",
+      "category": "Health",
+      "generated_at": "2026-12-17T13:32:01.551465"
+    },
+    {
+      "english": "I’m sneezing nonstop, it’s driving me crazy.",
+      "greek": "Κάνω φτερνίσματα ασταμάτητα, με τρελαίνει.",
+      "transliteration": "Kano fternismata astamata, me trelainei.",
+      "category": "Health",
+      "generated_at": "2026-12-17T13:32:01.551478"
+    },
+    {
+      "english": "My nose is blocked, I can’t breathe well.",
+      "greek": "Έχει βουλώσει η μύτη μου, δεν αναπνέω καλά.",
+      "transliteration": "Ehei voloseii miti mou, den anapneo kala.",
+      "category": "Health",
+      "generated_at": "2026-12-17T13:32:01.551480"
     }
   ],
-  "last_updated": "2026-12-17T00:35:26.332387"
+  "last_updated": "2026-12-17T13:32:01.551483"
 }
