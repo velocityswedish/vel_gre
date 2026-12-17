@@ -31697,7 +31697,28 @@
       "transliteration": "Mia anàsa, ena vima, tora.",
       "category": "Purpose",
       "generated_at": "2026-12-17T18:01:35.996247"
+    },
+    {
+      "english": "Okay, breathe, then carry on.",
+      "greek": "Εντάξει, ανάσα, και συνεχίζεις.",
+      "transliteration": "Endaksi, anasa, kai synehizis.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T22:26:08.811117"
+    },
+    {
+      "english": "Slow down, you’re doing fine.",
+      "greek": "Πάμε πιο αργά, τα καταφέρνεις.",
+      "transliteration": "Pame pio argа, ta katafernеis.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T22:26:08.811133"
+    },
+    {
+      "english": "Put your focus back on you.",
+      "greek": "Ξαναφέρνεις την προσοχή σου.",
+      "transliteration": "Xanаfernis tin prosoche sou.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T22:26:08.811135"
     }
   ],
-  "last_updated": "2026-12-17T18:01:35.996249"
+  "last_updated": "2026-12-17T22:26:08.811136"
 }
