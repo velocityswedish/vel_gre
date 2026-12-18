@@ -31718,7 +31718,28 @@
       "transliteration": "Xanаfernis tin prosoche sou.",
       "category": "Balance",
       "generated_at": "2026-12-17T22:26:08.811135"
+    },
+    {
+      "english": "You’re doing great, μπράβο σε εσένα.",
+      "greek": "Τα πας πολύ καλά, μπράβο σε εσένα.",
+      "transliteration": "Ta pas poli kala, brάvo se esena.",
+      "category": "Compliments",
+      "generated_at": "2026-12-18T13:04:19.494160"
+    },
+    {
+      "english": "That was smooth, πραγματικά το χάρηκες.",
+      "greek": "Ήταν τόσο άνετο, το πέτυχες.",
+      "transliteration": "Iταν toso aneto, to petyches.",
+      "category": "Compliments",
+      "generated_at": "2026-12-18T13:04:19.494176"
+    },
+    {
+      "english": "Nice job, συνεχίζεις να βελτιώνεσαι.",
+      "greek": "Μπράβο σου, συνεχίζεις να βελτιώνεσαι.",
+      "transliteration": "Brάvo sou, synechizeis na veltioynese.",
+      "category": "Compliments",
+      "generated_at": "2026-12-18T13:04:19.494177"
     }
   ],
-  "last_updated": "2026-12-17T22:26:08.811136"
+  "last_updated": "2026-12-18T13:04:19.494179"
 }
