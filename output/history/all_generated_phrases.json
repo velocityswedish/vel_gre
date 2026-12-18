@@ -31760,7 +31760,28 @@
       "transliteration": "Pare anasa, xalarose ti gnatho.",
       "category": "Growth",
       "generated_at": "2026-12-18T17:48:41.490116"
+    },
+    {
+      "english": "Text me when you get a second.",
+      "greek": "Στείλε μου μήνυμα, όταν βρεις λίγο χρόνο.",
+      "transliteration": "Steile mou minyma, otan vreis ligo chrono",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T22:24:12.052806"
+    },
+    {
+      "english": "I’m glad we can talk anytime.",
+      "greek": "Χαίρομαι που μπορούμε να μιλάμε όποτε θες.",
+      "transliteration": "Chiromai pou boroume na milame opote thes",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T22:24:12.052821"
+    },
+    {
+      "english": "When it’s tough, I’m on your side.",
+      "greek": "Όταν δυσκολεύουν τα πράγματα, είμαι δίπλα σου.",
+      "transliteration": "Otan dyskoleyoun ta pragmata, eimai dipla sou",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T22:24:12.052823"
     }
   ],
-  "last_updated": "2026-12-18T17:48:41.490118"
+  "last_updated": "2026-12-18T22:24:12.052824"
 }
