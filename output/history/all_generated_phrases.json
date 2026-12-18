@@ -31739,7 +31739,28 @@
       "transliteration": "Brάvo sou, synechizeis na veltioynese.",
       "category": "Compliments",
       "generated_at": "2026-12-18T13:04:19.494177"
+    },
+    {
+      "english": "Hey, you can do this, little by little.",
+      "greek": "Έλα, μπορείς, σιγά-σιγά.",
+      "transliteration": "Ela, boreis, siga-siga.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T17:48:41.490102"
+    },
+    {
+      "english": "Take a pause, then try again.",
+      "greek": "Κάνε μια παύση, και ξαναπροσπάθησε.",
+      "transliteration": "Kane mia pavsi, kai xanakataprosi9pese.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T17:48:41.490114"
+    },
+    {
+      "english": "Breathe, relax your jaw, unclench your face.",
+      "greek": "Πάρε ανάσα, χαλάρωσε τη γνάθο.",
+      "transliteration": "Pare anasa, xalarose ti gnatho.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T17:48:41.490116"
     }
   ],
-  "last_updated": "2026-12-18T13:04:19.494179"
+  "last_updated": "2026-12-18T17:48:41.490118"
 }
