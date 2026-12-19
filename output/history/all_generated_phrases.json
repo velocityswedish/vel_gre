@@ -31823,7 +31823,28 @@
       "transliteration": "Káno pavsi, kai xesfíγgeii énταση.",
       "category": "Happiness",
       "generated_at": "2026-12-19T17:14:39.584385"
+    },
+    {
+      "english": "Take a breath, let go a bit",
+      "greek": "Πάρε μια ανάσα, άσε λίγο",
+      "transliteration": "Páre mia anása, áse ligo",
+      "category": "Joy",
+      "generated_at": "2026-12-19T21:39:47.656442"
+    },
+    {
+      "english": "Smile first, everything feels less heavy",
+      "greek": "Χαμογέλα πρώτα, όλα βαραίνουν λιγότερο",
+      "transliteration": "Hamogéla prōta, óla varaínoun ligotéro",
+      "category": "Joy",
+      "generated_at": "2026-12-19T21:39:47.656457"
+    },
+    {
+      "english": "Choose one good thing, right now",
+      "greek": "Διάλεξε ένα καλό πράγμα, τώρα",
+      "transliteration": "Dialéxe ena kaló prágma, tóra",
+      "category": "Joy",
+      "generated_at": "2026-12-19T21:39:47.656458"
     }
   ],
-  "last_updated": "2026-12-19T17:14:39.584386"
+  "last_updated": "2026-12-19T21:39:47.656460"
 }
