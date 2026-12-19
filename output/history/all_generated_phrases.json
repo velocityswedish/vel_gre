@@ -31781,7 +31781,28 @@
       "transliteration": "Otan dyskoleyoun ta pragmata, eimai dipla sou",
       "category": "Friendship",
       "generated_at": "2026-12-18T22:24:12.052823"
+    },
+    {
+      "english": "Sorry, I interrupted you.",
+      "greek": "Συγγνώμη, σε διέκοψα.",
+      "transliteration": "Syn gnomi, se diekopsa.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-19T12:35:10.233198"
+    },
+    {
+      "english": "Sorry about that mix-up, my fault.",
+      "greek": "Συγγνώμη για τη μπέρδεμα, φταίω εγώ.",
+      "transliteration": "Syn gnomi gia ti berδεma, ftaiō ego.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-19T12:35:10.233212"
+    },
+    {
+      "english": "Sorry, I said the wrong thing.",
+      "greek": "Συγγνώμη, είπα λάθος πράγμα.",
+      "transliteration": "Syn gnomi, eipa lathos pragma.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-19T12:35:10.233214"
     }
   ],
-  "last_updated": "2026-12-18T22:24:12.052824"
+  "last_updated": "2026-12-19T12:35:10.233216"
 }
