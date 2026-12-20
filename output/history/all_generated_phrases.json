@@ -31844,7 +31844,28 @@
       "transliteration": "Dialéxe ena kaló prágma, tóra",
       "category": "Joy",
       "generated_at": "2026-12-19T21:39:47.656458"
+    },
+    {
+      "english": "One more thing, please, sorry.",
+      "greek": "Μια ακόμα ερώτηση, παρακαλώ, συγγνώμη.",
+      "transliteration": "Mia akoma erotisi, parakalo, syngnomi.",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T12:41:09.519941"
+    },
+    {
+      "english": "Make it two, please.",
+      "greek": "Κάν’ το δύο, σε παρακαλώ.",
+      "transliteration": "Kan’ to dyo, se parakalo.",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T12:41:09.519954"
+    },
+    {
+      "english": "Just three, that’s enough.",
+      "greek": "Μόνο τρία, είναι αρκετά.",
+      "transliteration": "Mono tria, ine arketa.",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T12:41:09.519956"
     }
   ],
-  "last_updated": "2026-12-19T21:39:47.656460"
+  "last_updated": "2026-12-20T12:41:09.519958"
 }
