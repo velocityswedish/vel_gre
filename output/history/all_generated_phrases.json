@@ -31928,7 +31928,28 @@
       "transliteration": "Tha íthela enan kafé, parakaló̱.",
       "category": "Travel",
       "generated_at": "2026-12-21T15:51:15.452129"
+    },
+    {
+      "english": "Hi! Are you doing okay today?",
+      "greek": "Γεια σου! Πώς είσαι σήμερα;",
+      "transliteration": "Geia sou! Pos ise simera?",
+      "category": "Introductions",
+      "generated_at": "2026-12-21T21:14:18.933773"
+    },
+    {
+      "english": "Good morning, how’s everything with you?",
+      "greek": "Καλημέρα, πώς πάνε τα πράγματα;",
+      "transliteration": "Kalimera, pos pane ta pragmata?",
+      "category": "Introductions",
+      "generated_at": "2026-12-21T21:14:18.933789"
+    },
+    {
+      "english": "Hey, what have you been up to?",
+      "greek": "Τι κάνεις; Τι έγινε τελευταία;",
+      "transliteration": "Ti kaneis? Ti egine teleftaia?",
+      "category": "Introductions",
+      "generated_at": "2026-12-21T21:14:18.933791"
     }
   ],
-  "last_updated": "2026-12-21T15:51:15.452131"
+  "last_updated": "2026-12-21T21:14:18.933793"
 }
