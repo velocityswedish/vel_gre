@@ -31907,7 +31907,28 @@
       "transliteration": "Mila tora, mi to afinèis.",
       "category": "Courage",
       "generated_at": "2026-12-20T21:54:59.167683"
+    },
+    {
+      "english": "Hi! Where is the metro station?",
+      "greek": "Γεια! Πού είναι ο σταθμός του μετρό;",
+      "transliteration": "Geia! Pou einai o stathmos tou metro?",
+      "category": "Travel",
+      "generated_at": "2026-12-21T15:51:15.452111"
+    },
+    {
+      "english": "Excuse me, can you help me?",
+      "greek": "Συγγνώμη, μπορείς να με βοηθήσεις;",
+      "transliteration": "Sygghóni̱mi, boréas na me voithí̱seis?",
+      "category": "Travel",
+      "generated_at": "2026-12-21T15:51:15.452127"
+    },
+    {
+      "english": "I’d like a coffee, please.",
+      "greek": "Θα ήθελα έναν καφέ, παρακαλώ.",
+      "transliteration": "Tha íthela enan kafé, parakaló̱.",
+      "category": "Travel",
+      "generated_at": "2026-12-21T15:51:15.452129"
     }
   ],
-  "last_updated": "2026-12-20T21:54:59.167686"
+  "last_updated": "2026-12-21T15:51:15.452131"
 }
