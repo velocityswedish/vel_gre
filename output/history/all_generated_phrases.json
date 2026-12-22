@@ -31970,7 +31970,28 @@
       "transliteration": "Kyrie, den to katalavaino.",
       "category": "School",
       "generated_at": "2026-12-22T00:59:27.736607"
+    },
+    {
+      "english": "Thank you for being here with me.",
+      "greek": "Σε ευχαριστώ που είσαι εδώ μαζί μου.",
+      "transliteration": "Se efcharistó pou eísai edó mazi mou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T14:26:22.836963"
+    },
+    {
+      "english": "I’m grateful for your gentle support.",
+      "greek": "Είμαι ευγνώμων για τη στήριξή σου, απαλά.",
+      "transliteration": "Eímai evgnómona gia ti stírixē sou, apalá.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T14:26:22.836985"
+    },
+    {
+      "english": "Thanks for checking in on me.",
+      "greek": "Ευχαριστώ που με ρώτησες πώς είμαι.",
+      "transliteration": "Efcharistó pou me rōtíses pṓs eímai.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T14:26:22.836987"
     }
   ],
-  "last_updated": "2026-12-22T00:59:27.736609"
+  "last_updated": "2026-12-22T14:26:22.836989"
 }
