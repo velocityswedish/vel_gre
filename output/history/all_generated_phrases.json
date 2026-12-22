@@ -31949,7 +31949,28 @@
       "transliteration": "Ti kaneis? Ti egine teleftaia?",
       "category": "Introductions",
       "generated_at": "2026-12-21T21:14:18.933791"
+    },
+    {
+      "english": "Do we have math today?",
+      "greek": "Έχουμε μάθημα σήμερα;",
+      "transliteration": "Echoume mathima simera?",
+      "category": "School",
+      "generated_at": "2026-12-22T00:59:27.736587"
+    },
+    {
+      "english": "Is the homework due today?",
+      "greek": "Η εργασία μας είναι για σήμερα;",
+      "transliteration": "I ergasia mas einai gia simera?",
+      "category": "School",
+      "generated_at": "2026-12-22T00:59:27.736605"
+    },
+    {
+      "english": "Teacher, I don’t understand this.",
+      "greek": "Κύριε, δεν το καταλαβαίνω.",
+      "transliteration": "Kyrie, den to katalavaino.",
+      "category": "School",
+      "generated_at": "2026-12-22T00:59:27.736607"
     }
   ],
-  "last_updated": "2026-12-21T21:14:18.933793"
+  "last_updated": "2026-12-22T00:59:27.736609"
 }
