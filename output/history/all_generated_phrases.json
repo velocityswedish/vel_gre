@@ -32012,7 +32012,28 @@
       "transliteration": "To afino tora, kai pairno anasa.",
       "category": "Forgiveness",
       "generated_at": "2026-12-22T19:32:56.536880"
+    },
+    {
+      "english": "I’m calm and relaxed.",
+      "greek": "Είμαι ήρεμος τώρα.",
+      "transliteration": "Eimai ireemos tora",
+      "category": "Emotions",
+      "generated_at": "2026-12-22T23:30:36.497416"
+    },
+    {
+      "english": "Tomorrow makes me anxious.",
+      "greek": "Το αύριο με αγχώνει.",
+      "transliteration": "To avrio me agchonéi",
+      "category": "Emotions",
+      "generated_at": "2026-12-22T23:30:36.497427"
+    },
+    {
+      "english": "I can’t wait for tonight.",
+      "greek": "Δεν αντέχω να ’ρθει απόψε.",
+      "transliteration": "Den antechō na erθei apopse",
+      "category": "Emotions",
+      "generated_at": "2026-12-22T23:30:36.497429"
     }
   ],
-  "last_updated": "2026-12-22T19:32:56.536882"
+  "last_updated": "2026-12-22T23:30:36.497431"
 }
