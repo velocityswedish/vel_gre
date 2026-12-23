@@ -32075,7 +32075,28 @@
       "transliteration": "Anánepse kai áse ta na xe-diplothoún.",
       "category": "Patience",
       "generated_at": "2026-12-23T19:14:10.443005"
+    },
+    {
+      "english": "Hello, we’re ready to order now.",
+      "greek": "Γεια σας, είμαστε έτοιμοι να παραγγείλουμε.",
+      "transliteration": "Geia sas, eime astoi na paraggeiloume.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-23T23:28:37.750690"
+    },
+    {
+      "english": "What’s the house specialty today?",
+      "greek": "Τι έχει το μαγαζί σήμερα;",
+      "transliteration": "Ti echei to magazí simera?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-23T23:28:37.750712"
+    },
+    {
+      "english": "I’ll take the chicken, please.",
+      "greek": "Θα πάρω κοτόπουλο, παρακαλώ.",
+      "transliteration": "Tha paro kotopoulo, parakaló.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-23T23:28:37.750713"
     }
   ],
-  "last_updated": "2026-12-23T19:14:10.443010"
+  "last_updated": "2026-12-23T23:28:37.750714"
 }
