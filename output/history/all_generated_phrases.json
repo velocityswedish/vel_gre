@@ -32096,7 +32096,28 @@
       "transliteration": "Tha paro kotopoulo, parakaló.",
       "category": "Restaurant",
       "generated_at": "2026-12-23T23:28:37.750713"
+    },
+    {
+      "english": "Hey, what are your sandwich options?",
+      "greek": "Γεια, τι σάντουιτς έχετε;",
+      "transliteration": "Geia, ti sandouits echete;",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-24T14:08:44.411523"
+    },
+    {
+      "english": "Do you have a refill on coffee?",
+      "greek": "Γίνεται ξαναγεμισμα στον καφέ;",
+      "transliteration": "Gineta xana-gemisma ston ka(e)fe?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-24T14:08:44.411537"
+    },
+    {
+      "english": "I’d like it without sugar, please.",
+      "greek": "Θα το θέλατε χωρίς ζάχαρη, παρακαλώ.",
+      "transliteration": "Tha to thelate choris zachari, parakalo",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-24T14:08:44.411538"
     }
   ],
-  "last_updated": "2026-12-23T23:28:37.750714"
+  "last_updated": "2026-12-24T14:08:44.411540"
 }
