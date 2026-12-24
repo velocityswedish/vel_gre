@@ -32117,7 +32117,28 @@
       "transliteration": "Tha to thelate choris zachari, parakalo",
       "category": "Coffee Shop",
       "generated_at": "2026-12-24T14:08:44.411538"
+    },
+    {
+      "english": "It’s six o’clock, right?",
+      "greek": "Είναι έξι, σωστά;",
+      "transliteration": "Íne eksí, sotá?",
+      "category": "Time",
+      "generated_at": "2026-12-24T19:04:55.523628"
+    },
+    {
+      "english": "We’re meeting at eight sharp.",
+      "greek": "Συναντιόμαστε στις οκτώ ακριβώς.",
+      "transliteration": "Synantiómaste stis októ akrivós",
+      "category": "Time",
+      "generated_at": "2026-12-24T19:04:55.523646"
+    },
+    {
+      "english": "Can we change it to three?",
+      "greek": "Γίνεται να το πάμε στις τρεις;",
+      "transliteration": "Gínete na to páme stis treis?",
+      "category": "Time",
+      "generated_at": "2026-12-24T19:04:55.523647"
     }
   ],
-  "last_updated": "2026-12-24T14:08:44.411540"
+  "last_updated": "2026-12-24T19:04:55.523649"
 }
