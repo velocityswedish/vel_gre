@@ -32180,7 +32180,28 @@
       "transliteration": "Elpízo na sou pηgaínei kalá i evdomáda.",
       "category": "Small Talk",
       "generated_at": "2026-12-25T14:06:00.740413"
+    },
+    {
+      "english": "I hit snooze, and smile.",
+      "greek": "Πατάω αναβολή, και χαμογελάω.",
+      "transliteration": "Patao anavoli, ke hamogeláo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T18:55:37.218489"
+    },
+    {
+      "english": "I sit up, then check my phone.",
+      "greek": "Κάθομαι όρθιος, και τσεκάρω το κινητό.",
+      "transliteration": "Káthome orthios, ke tsékarо to kinito.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T18:55:37.218504"
+    },
+    {
+      "english": "I open the curtains for daylight.",
+      "greek": "Ανοίγω τις κουρτίνες να μπει φως.",
+      "transliteration": "Anoigo tis kourtínes na bi fōs.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T18:55:37.218506"
     }
   ],
-  "last_updated": "2026-12-25T14:06:00.740415"
+  "last_updated": "2026-12-25T18:55:37.218507"
 }
