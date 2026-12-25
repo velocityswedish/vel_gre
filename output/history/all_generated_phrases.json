@@ -32159,7 +32159,28 @@
       "transliteration": "Móno gia lígo, mi viazése.",
       "category": "Inner Peace",
       "generated_at": "2026-12-24T23:13:16.675459"
+    },
+    {
+      "english": "Good to see you around, by the way.",
+      "greek": "Χάρηκα που σε βλέπω, παρεμπιπτόντως.",
+      "transliteration": "Hárika pou se vlépo, parempiptónos.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-25T14:06:00.740396"
+    },
+    {
+      "english": "How have you been lately?",
+      "greek": "Τι κάνεις τελευταία;",
+      "transliteration": "Ti kánis tslefía-ta?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-25T14:06:00.740411"
+    },
+    {
+      "english": "Hope your week’s going well.",
+      "greek": "Ελπίζω να σου πηγαίνει καλά η εβδομάδα.",
+      "transliteration": "Elpízo na sou pηgaínei kalá i evdomáda.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-25T14:06:00.740413"
     }
   ],
-  "last_updated": "2026-12-24T23:13:16.675461"
+  "last_updated": "2026-12-25T14:06:00.740415"
 }
