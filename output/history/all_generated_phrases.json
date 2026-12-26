@@ -32222,7 +32222,28 @@
       "transliteration": "S fí-xe ton kor-mó, ká-ne pio ar-ghá ví-ma-ta.",
       "category": "Strength",
       "generated_at": "2026-12-25T23:10:55.454372"
+    },
+    {
+      "english": "Please, you can borrow mine.",
+      "greek": "Βέβαια, μπορείς να πάρεις το δικό μου.",
+      "transliteration": "Vévya, borís na páreis to dikó mou.",
+      "category": "Kindness",
+      "generated_at": "2026-12-26T13:29:47.149661"
+    },
+    {
+      "english": "I’ll let you finish first, go ahead.",
+      "greek": "Πρώτα εσύ, τελείωσε, άνετα.",
+      "transliteration": "Próta esý, teléiose, áneta.",
+      "category": "Kindness",
+      "generated_at": "2026-12-26T13:29:47.149672"
+    },
+    {
+      "english": "That’s a good point, nice thought.",
+      "greek": "Καλή ιδέα, μπράβο, αυτό σκέφτηκες.",
+      "transliteration": "Kalí idéa, brávo, aftó skeftikes.",
+      "category": "Kindness",
+      "generated_at": "2026-12-26T13:29:47.149674"
     }
   ],
-  "last_updated": "2026-12-25T23:10:55.454374"
+  "last_updated": "2026-12-26T13:29:47.149676"
 }
