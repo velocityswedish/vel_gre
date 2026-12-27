@@ -32285,7 +32285,28 @@
       "transliteration": "Zographízis aschíma epítides, se xemplokárei.",
       "category": "Creativity",
       "generated_at": "2026-12-26T22:21:41.261937"
+    },
+    {
+      "english": "Can I get a coffee to go, please?",
+      "greek": "Μπορώ να πάρω έναν καφέ για έξω;",
+      "transliteration": "Boro na paro ena kafe gia exo?",
+      "category": "Food",
+      "generated_at": "2026-12-27T13:42:14.965898"
+    },
+    {
+      "english": "What’s in this salad?",
+      "greek": "Τι έχει αυτή η σαλάτα;",
+      "transliteration": "Ti exei aftii salata?",
+      "category": "Food",
+      "generated_at": "2026-12-27T13:42:14.965915"
+    },
+    {
+      "english": "Do you have gluten-free options?",
+      "greek": "Έχετε επιλογές χωρίς γλουτένη;",
+      "transliteration": "Exete epiloges xoris glouteni?",
+      "category": "Food",
+      "generated_at": "2026-12-27T13:42:14.965917"
     }
   ],
-  "last_updated": "2026-12-26T22:21:41.261939"
+  "last_updated": "2026-12-27T13:42:14.965919"
 }
