@@ -32369,7 +32369,28 @@
       "transliteration": "Prosécho tis mikrές charés gýro mou.",
       "category": "Happiness",
       "generated_at": "2026-12-28T17:00:15.758221"
+    },
+    {
+      "english": "Walk a bit, then follow the signs.",
+      "greek": "Πήγαινε λίγο, μετά ακολούθα τις πινακίδες.",
+      "transliteration": "Piina li, meta akolouθa tis pinakides.",
+      "category": "Directions",
+      "generated_at": "2026-12-28T22:51:56.039792"
+    },
+    {
+      "english": "Take the first street on your right.",
+      "greek": "Πάρε την πρώτη οδό δεξιά.",
+      "transliteration": "Pare tin proti odo dexia.",
+      "category": "Directions",
+      "generated_at": "2026-12-28T22:51:56.039809"
+    },
+    {
+      "english": "Go past the bakery, you’ll see it.",
+      "greek": "Πέρασε την αρτοποιία, θα το δεις.",
+      "transliteration": "Perase tin artopoiia, tha to deis.",
+      "category": "Directions",
+      "generated_at": "2026-12-28T22:51:56.039812"
     }
   ],
-  "last_updated": "2026-12-28T17:00:15.758224"
+  "last_updated": "2026-12-28T22:51:56.039814"
 }
