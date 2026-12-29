@@ -32390,7 +32390,28 @@
       "transliteration": "Perase tin artopoiia, tha to deis.",
       "category": "Directions",
       "generated_at": "2026-12-28T22:51:56.039812"
+    },
+    {
+      "english": "Pause, breathe, and keep going.",
+      "greek": "Στάσου, πάρε ανάσα, και συνέχισε.",
+      "transliteration": "Stàsou, páre anása, kai synechíse",
+      "category": "Growth",
+      "generated_at": "2026-12-29T02:05:01.753125"
+    },
+    {
+      "english": "Slow down, you’ve got time.",
+      "greek": "Κάνε λίγο πιο αργά, έχεις χρόνο.",
+      "transliteration": "Káne lígo pio arghá, éheis chròno",
+      "category": "Growth",
+      "generated_at": "2026-12-29T02:05:01.753144"
+    },
+    {
+      "english": "Let it pass, don’t chase it.",
+      "greek": "Άστο να περάσει, μην το κυνηγάς.",
+      "transliteration": "ásto na perásei, min to kynigás",
+      "category": "Growth",
+      "generated_at": "2026-12-29T02:05:01.753146"
     }
   ],
-  "last_updated": "2026-12-28T22:51:56.039814"
+  "last_updated": "2026-12-29T02:05:01.753148"
 }
