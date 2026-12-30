@@ -32453,7 +32453,28 @@
       "transliteration": "Xekúmbose tous ómous su, sigá-sigá.",
       "category": "Mindfulness",
       "generated_at": "2026-12-29T20:17:38.739960"
+    },
+    {
+      "english": "Hello, what’s up today?",
+      "greek": "Γεια σου, τι γίνεται σήμερα;",
+      "transliteration": "Geia sou, ti ginetai simera;",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T23:54:52.897435"
+    },
+    {
+      "english": "Good evening! How are things?",
+      "greek": "Καλησπέρα! Πώς πάνε τα πράγματα;",
+      "transliteration": "Kalispera! Pos pane ta pragmata;",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T23:54:52.897448"
+    },
+    {
+      "english": "Nice to see you, really.",
+      "greek": "Χάρηκα που σε βλέπω, αλήθεια.",
+      "transliteration": "Charika pou se vlepso, alithia.",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T23:54:52.897450"
     }
   ],
-  "last_updated": "2026-12-29T20:17:38.739962"
+  "last_updated": "2026-12-29T23:54:52.897451"
 }
