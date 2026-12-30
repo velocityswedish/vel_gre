@@ -32474,7 +32474,28 @@
       "transliteration": "Charika pou se vlepso, alithia.",
       "category": "Greetings",
       "generated_at": "2026-12-29T23:54:52.897450"
+    },
+    {
+      "english": "Breathe, and take the next step.",
+      "greek": "Ανάπνευσε, και πάρε το επόμενο βήμα.",
+      "transliteration": "Anapnevse, kai pare to epomeno vima.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T14:34:11.956018"
+    },
+    {
+      "english": "Say it anyway, even quietly.",
+      "greek": "Πες το κι ας είναι χαμηλά.",
+      "transliteration": "Pes to ki as einai hamila.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T14:34:11.956033"
+    },
+    {
+      "english": "I’ll handle it, one bit at a time.",
+      "greek": "Θα το βγάλω πέρα, λίγο-λίγο.",
+      "transliteration": "Tha to bgalw pera, ligo-ligo.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T14:34:11.956034"
     }
   ],
-  "last_updated": "2026-12-29T23:54:52.897451"
+  "last_updated": "2026-12-30T14:34:11.956035"
 }
