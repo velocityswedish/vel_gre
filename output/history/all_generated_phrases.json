@@ -32495,7 +32495,28 @@
       "transliteration": "Tha to bgalw pera, ligo-ligo.",
       "category": "Courage",
       "generated_at": "2026-12-30T14:34:11.956034"
+    },
+    {
+      "english": "Breathe out slowly, you’re safe here.",
+      "greek": "Ανάπνευσε αργά, είσαι ασφαλής εδώ.",
+      "transliteration": "Anápnevse arghá, ísai asfalís edó.",
+      "category": "Balance",
+      "generated_at": "2026-12-30T19:50:14.103573"
+    },
+    {
+      "english": "Wipe the slate clean, start again.",
+      "greek": "Σβήσε το, και ξαναρχίζεις.",
+      "transliteration": "Svíse to, kai ksanarhízis.",
+      "category": "Balance",
+      "generated_at": "2026-12-30T19:50:14.103585"
+    },
+    {
+      "english": "Let go for a moment, just now.",
+      "greek": "Άσε το για λίγο, τώρα.",
+      "transliteration": "Áse to yia lígo, tóra.",
+      "category": "Balance",
+      "generated_at": "2026-12-30T19:50:14.103587"
     }
   ],
-  "last_updated": "2026-12-30T14:34:11.956035"
+  "last_updated": "2026-12-30T19:50:14.103588"
 }
