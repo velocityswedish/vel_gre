@@ -32579,7 +32579,28 @@
       "transliteration": "Mia mikri gelakia allazei oli mera.",
       "category": "Joy",
       "generated_at": "2026-12-31T20:04:09.882504"
+    },
+    {
+      "english": "Good morning, teacher.",
+      "greek": "Καλημέρα, κύριε.",
+      "transliteration": "Kalēmera, kyri-e.",
+      "category": "School",
+      "generated_at": "2026-12-31T23:52:17.863699"
+    },
+    {
+      "english": "Where’s the board, please?",
+      "greek": "Πού είναι ο πίνακας, σε παρακαλώ;",
+      "transliteration": "Pou einai o pinakas, se parakalō?",
+      "category": "School",
+      "generated_at": "2026-12-31T23:52:17.863711"
+    },
+    {
+      "english": "Let’s start now, please.",
+      "greek": "Αρχίζουμε τώρα, σε παρακαλώ.",
+      "transliteration": "Arhizoume tora, se parakalō.",
+      "category": "School",
+      "generated_at": "2026-12-31T23:52:17.863712"
     }
   ],
-  "last_updated": "2026-12-31T20:04:09.882505"
+  "last_updated": "2026-12-31T23:52:17.863715"
 }
