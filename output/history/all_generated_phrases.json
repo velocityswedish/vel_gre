@@ -32516,7 +32516,28 @@
       "transliteration": "Áse to yia lígo, tóra.",
       "category": "Balance",
       "generated_at": "2026-12-30T19:50:14.103587"
+    },
+    {
+      "english": "Before you start, take one calm breath.",
+      "greek": "Πριν ξεκινήσεις, πάρε μια ήρεμη ανάσα.",
+      "transliteration": "Prin ksekinise, pare mia irimi anasa.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T23:57:58.424796"
+    },
+    {
+      "english": "Pick one worry, then let it go.",
+      "greek": "Πάρε μια σκέψη ανησυχίας, κι αφήσ’ την.",
+      "transliteration": "Pare mia skepse anisychias, ki afis’ tin.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T23:57:58.424812"
+    },
+    {
+      "english": "Walk out, the rest can wait.",
+      "greek": "Βγες έξω, τα άλλα μπορούν να περιμένουν.",
+      "transliteration": "Vges ekso, ta alla mporeoun na perimenoun.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T23:57:58.424814"
     }
   ],
-  "last_updated": "2026-12-30T19:50:14.103588"
+  "last_updated": "2026-12-30T23:57:58.424817"
 }
