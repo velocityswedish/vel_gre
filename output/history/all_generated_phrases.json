@@ -32537,7 +32537,28 @@
       "transliteration": "Vges ekso, ta alla mporeoun na perimenoun.",
       "category": "Inspiration",
       "generated_at": "2026-12-30T23:57:58.424814"
+    },
+    {
+      "english": "Looks like windy weather is coming.",
+      "greek": "Μάλλον έρχεται καιρός με αέρα.",
+      "transliteration": "Mal-lon erche-tai kai-ros me ae-ra.",
+      "category": "Weather",
+      "generated_at": "2026-12-31T14:45:54.578712"
+    },
+    {
+      "english": "The sky is getting cloudy.",
+      "greek": "Ο ουρανός αρχίζει να συννεφιάζει.",
+      "transliteration": "O oura-nós ar-chí-zei na sin-ne-fiá-zi.",
+      "category": "Weather",
+      "generated_at": "2026-12-31T14:45:54.578728"
+    },
+    {
+      "english": "I think it might snow later.",
+      "greek": "Νομίζω μπορεί να χιονίσει αργότερα.",
+      "transliteration": "No-mí-zo mporéi na hio-ní-sei ar-gó-te-ra.",
+      "category": "Weather",
+      "generated_at": "2026-12-31T14:45:54.578730"
     }
   ],
-  "last_updated": "2026-12-30T23:57:58.424817"
+  "last_updated": "2026-12-31T14:45:54.578732"
 }
