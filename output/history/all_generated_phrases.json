@@ -32621,7 +32621,28 @@
       "transliteration": "O stomáchi mou íne anakateméno, niótho naftía",
       "category": "Health",
       "generated_at": "2027-01-01T15:12:06.418536"
+    },
+    {
+      "english": "I’ve done hard things before.",
+      "greek": "Έχω ξανακάνει δύσκολα πράγματα.",
+      "transliteration": "Ekhō ksana-kanei dyskola pragmata.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T20:15:16.073710"
+    },
+    {
+      "english": "I slow down, I speak clearly.",
+      "greek": "Αργώνω, και μιλάω καθαρά.",
+      "transliteration": "Argō, kai milāō katharā.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T20:15:16.073722"
+    },
+    {
+      "english": "I can handle this, really.",
+      "greek": "Μπορώ να το χειριστώ, πραγματικά.",
+      "transliteration": "Borō na to cheiristō, pragmatika.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T20:15:16.073724"
     }
   ],
-  "last_updated": "2027-01-01T15:12:06.418537"
+  "last_updated": "2027-01-01T20:15:16.073726"
 }
