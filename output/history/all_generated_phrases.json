@@ -32600,7 +32600,28 @@
       "transliteration": "Arhizoume tora, se parakalō.",
       "category": "School",
       "generated_at": "2026-12-31T23:52:17.863712"
+    },
+    {
+      "english": "I have a headache, not too bad.",
+      "greek": "Έχω πονοκέφαλο, δεν είναι τόσο έντονο.",
+      "transliteration": "Éxo ponokéfalo, den íne tóso éntono",
+      "category": "Health",
+      "generated_at": "2027-01-01T15:12:06.418519"
+    },
+    {
+      "english": "I feel dizzy when I stand up.",
+      "greek": "Μου έρχεται ζαλάδα όταν σηκώνομαι.",
+      "transliteration": "Mou érchete zaláda otan sigónome",
+      "category": "Health",
+      "generated_at": "2027-01-01T15:12:06.418534"
+    },
+    {
+      "english": "My stomach feels upset, I’m nauseous.",
+      "greek": "Ο στομάχι μου είναι ανακατεμένο, νιώθω ναυτία.",
+      "transliteration": "O stomáchi mou íne anakateméno, niótho naftía",
+      "category": "Health",
+      "generated_at": "2027-01-01T15:12:06.418536"
     }
   ],
-  "last_updated": "2026-12-31T23:52:17.863715"
+  "last_updated": "2027-01-01T15:12:06.418537"
 }
